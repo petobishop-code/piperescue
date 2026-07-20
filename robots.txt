@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piperescue.vercel.app/sitemap.xml

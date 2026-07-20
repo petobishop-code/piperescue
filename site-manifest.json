@@ -1,0 +1,241 @@
+{
+  "brandName": "배관구조대",
+  "brandSlug": "piperescue",
+  "phone": "010-7601-1156",
+  "kakaoId": "hhssoohso",
+  "industry": "하수구/배관",
+  "siteUrl": "https://piperescue.vercel.app",
+  "pages": [
+    {
+      "file": "광산구변기막힘.html",
+      "keyword": "광산구변기막힘",
+      "region": "광산구",
+      "service": "변기막힘",
+      "title": "광산구변기막힘 | 배관구조대",
+      "description": "광산구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "광산구싱크대막힘.html",
+      "keyword": "광산구싱크대막힘",
+      "region": "광산구",
+      "service": "싱크대막힘",
+      "title": "광산구싱크대막힘 | 배관구조대",
+      "description": "광산구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "광산구하수구막힘.html",
+      "keyword": "광산구하수구막힘",
+      "region": "광산구",
+      "service": "하수구막힘",
+      "title": "광산구하수구막힘 | 배관구조대",
+      "description": "광산구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "금정구변기막힘.html",
+      "keyword": "금정구변기막힘",
+      "region": "금정구",
+      "service": "변기막힘",
+      "title": "금정구변기막힘 | 배관구조대",
+      "description": "금정구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "금정구싱크대막힘.html",
+      "keyword": "금정구싱크대막힘",
+      "region": "금정구",
+      "service": "싱크대막힘",
+      "title": "금정구싱크대막힘 | 배관구조대",
+      "description": "금정구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "금정구하수구막힘.html",
+      "keyword": "금정구하수구막힘",
+      "region": "금정구",
+      "service": "하수구막힘",
+      "title": "금정구하수구막힘 | 배관구조대",
+      "description": "금정구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "부평구변기막힘.html",
+      "keyword": "부평구변기막힘",
+      "region": "부평구",
+      "service": "변기막힘",
+      "title": "부평구변기막힘 | 배관구조대",
+      "description": "부평구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "부평구싱크대막힘.html",
+      "keyword": "부평구싱크대막힘",
+      "region": "부평구",
+      "service": "싱크대막힘",
+      "title": "부평구싱크대막힘 | 배관구조대",
+      "description": "부평구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "부평구하수구막힘.html",
+      "keyword": "부평구하수구막힘",
+      "region": "부평구",
+      "service": "하수구막힘",
+      "title": "부평구하수구막힘 | 배관구조대",
+      "description": "부평구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "상당구변기막힘.html",
+      "keyword": "상당구변기막힘",
+      "region": "상당구",
+      "service": "변기막힘",
+      "title": "상당구변기막힘 | 배관구조대",
+      "description": "상당구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "상당구싱크대막힘.html",
+      "keyword": "상당구싱크대막힘",
+      "region": "상당구",
+      "service": "싱크대막힘",
+      "title": "상당구싱크대막힘 | 배관구조대",
+      "description": "상당구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "상당구하수구막힘.html",
+      "keyword": "상당구하수구막힘",
+      "region": "상당구",
+      "service": "하수구막힘",
+      "title": "상당구하수구막힘 | 배관구조대",
+      "description": "상당구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "수성구변기막힘.html",
+      "keyword": "수성구변기막힘",
+      "region": "수성구",
+      "service": "변기막힘",
+      "title": "수성구변기막힘 | 배관구조대",
+      "description": "수성구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "수성구싱크대막힘.html",
+      "keyword": "수성구싱크대막힘",
+      "region": "수성구",
+      "service": "싱크대막힘",
+      "title": "수성구싱크대막힘 | 배관구조대",
+      "description": "수성구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "수성구하수구막힘.html",
+      "keyword": "수성구하수구막힘",
+      "region": "수성구",
+      "service": "하수구막힘",
+      "title": "수성구하수구막힘 | 배관구조대",
+      "description": "수성구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "연수구변기막힘.html",
+      "keyword": "연수구변기막힘",
+      "region": "연수구",
+      "service": "변기막힘",
+      "title": "연수구변기막힘 | 배관구조대",
+      "description": "연수구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "연수구싱크대막힘.html",
+      "keyword": "연수구싱크대막힘",
+      "region": "연수구",
+      "service": "싱크대막힘",
+      "title": "연수구싱크대막힘 | 배관구조대",
+      "description": "연수구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "연수구하수구막힘.html",
+      "keyword": "연수구하수구막힘",
+      "region": "연수구",
+      "service": "하수구막힘",
+      "title": "연수구하수구막힘 | 배관구조대",
+      "description": "연수구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "중원구변기막힘.html",
+      "keyword": "중원구변기막힘",
+      "region": "중원구",
+      "service": "변기막힘",
+      "title": "중원구변기막힘 | 배관구조대",
+      "description": "중원구변기막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "중원구싱크대막힘.html",
+      "keyword": "중원구싱크대막힘",
+      "region": "중원구",
+      "service": "싱크대막힘",
+      "title": "중원구싱크대막힘 | 배관구조대",
+      "description": "중원구싱크대막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    },
+    {
+      "file": "중원구하수구막힘.html",
+      "keyword": "중원구하수구막힘",
+      "region": "중원구",
+      "service": "하수구막힘",
+      "title": "중원구하수구막힘 | 배관구조대",
+      "description": "중원구하수구막힘 원인 점검과 현장 작업 안내. 배관구조대 상담 010-7601-1156"
+    }
+  ],
+  "assets": {
+    "banners": [],
+    "bannerSource": "",
+    "gallery": [
+      "gallery-01.webp",
+      "gallery-02.webp",
+      "gallery-03.webp",
+      "gallery-04.webp",
+      "gallery-05.webp",
+      "gallery-06.webp",
+      "gallery-07.webp",
+      "gallery-08.webp",
+      "gallery-09.webp",
+      "gallery-10.webp",
+      "gallery-11.webp",
+      "gallery-12.webp",
+      "gallery-13.webp",
+      "gallery-14.webp",
+      "gallery-15.webp",
+      "gallery-16.webp",
+      "gallery-17.webp",
+      "gallery-18.webp",
+      "gallery-19.webp",
+      "gallery-20.webp",
+      "gallery-21.webp",
+      "gallery-22.webp",
+      "gallery-23.webp",
+      "gallery-24.webp",
+      "gallery-25.webp",
+      "gallery-26.webp",
+      "gallery-27.webp",
+      "gallery-28.webp",
+      "gallery-29.webp",
+      "gallery-30.webp",
+      "gallery-31.webp",
+      "gallery-32.webp",
+      "gallery-33.webp",
+      "gallery-34.webp",
+      "gallery-35.webp",
+      "gallery-36.webp",
+      "gallery-37.webp",
+      "gallery-38.webp",
+      "gallery-39.webp",
+      "gallery-40.webp",
+      "gallery-41.webp",
+      "gallery-42.webp",
+      "gallery-43.webp",
+      "gallery-44.webp",
+      "gallery-45.webp",
+      "gallery-46.webp",
+      "gallery-47.webp",
+      "gallery-48.webp",
+      "gallery-49.webp",
+      "gallery-50.webp"
+    ],
+    "gallerySource": "industries/drain/gallery",
+    "verifyFiles": [],
+    "verifySource": "",
+    "fairImages": [],
+    "fairImagesSource": "",
+    "heroImageSource": "",
+    "headerImageSource": ""
+  }
+}
