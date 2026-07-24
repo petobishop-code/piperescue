@@ -567,8 +567,10 @@
       "gallery-50.webp"
     ],
     "gallerySource": "industries/drain/gallery",
-    "verifyFiles": [],
-    "verifySource": "",
+    "verifyFiles": [
+      "naver631c5ecbb14200a964315c249b217074.html"
+    ],
+    "verifySource": "brands/piperescue/verify",
     "fairImages": [],
     "fairImagesSource": "",
     "heroImageSource": "",
